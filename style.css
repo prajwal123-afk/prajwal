@@ -379,3 +379,83 @@ h1, h2, h3 {
   background-color: rgba(255, 77, 90, 0.15);
   box-shadow: 0 0 8px #ff4d5a;
 }
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  /* Sidebar becomes horizontal top nav */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    padding: 1rem 0;
+    border-right: none;
+    border-bottom: 2px solid #ff4d5a;
+    flex-direction: row;
+    justify-content: center;
+    z-index: 1000;
+  }
+
+  .sidebar h2 {
+    margin: 0 2rem 0 0;
+    font-size: 1.5rem;
+    align-self: center;
+  }
+
+  .nav-links {
+    flex-direction: row;
+    width: auto;
+  }
+
+  .nav-links a {
+    margin: 0 1rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+  }
+
+  /* Move nav indicator below link for top nav */
+  .nav-indicator {
+    width: 40px !important;
+    height: 4px !important;
+    top: auto !important;
+    bottom: 0;
+    left: 0;
+    border-radius: 0;
+    transition: left 0.3s ease, width 0.3s ease;
+  }
+
+  /* Adjust indicator position on horizontal nav */
+  .nav-links {
+    position: relative;
+  }
+
+  /* Projects grid stack vertically */
+  .project-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Profile picture smaller */
+  .profile-pic {
+    width: 90px;
+    height: 90px;
+  }
+
+  /* Main content margin for fixed top nav */
+  .main-content {
+    margin-left: 0;
+    margin-top: 70px; /* height of top nav */
+    padding: 1rem;
+  }
+
+  /* Contact container stack */
+  .contact-container {
+    flex-direction: column;
+  }
+
+  /* Button font smaller */
+  .btn-download {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+}
