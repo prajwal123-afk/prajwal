@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prajwal Malla | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="sidebar">
+  <h2>Prajwal</h2>
+  <nav class="nav-links">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Get In Touch</a>
+  </nav>
+</div>
+
+
+  <div class="main-content">
+    <section id="home" class="animate-on-scroll">
+      <h1>Hi, I'm <span class="typed-text"></span></h1>
+      <p>A Computer Science Student at Texas College</p>
+      <img src="img/v.jpg" alt="Profile Picture" class="profile-pic" />
+    </section>
+
+    <section id="about" class="animate-on-scroll">
+      <h2>About Me</h2>
+      <p>I’m a 4th semester BCS student at Texas College. I passed +2 from Xavier College. I'm passionate about technology and currently learning the basics of Python, C, HTML, and databases.</p>
+    </section>
+
+    <section id="skills" class="animate-on-scroll">
+      <h2>Skills</h2>
+
+      <div class="skill">
+        <span>Python</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 40%;"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>C</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 60%;"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>HTML/CSS</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 35%;"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>SQL/Databases</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 30%;"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="projects" class="animate-on-scroll">
+      <h2>Projects</h2>
+
+      <div class="filter-buttons">
+        <button onclick="filterProjects('all')">All</button>
+        <button onclick="filterProjects('uiux')">UI/UX</button>
+        <button onclick="filterProjects('web')">Web</button>
+      </div>
+
+      <div class="project-grid">
+
+        <div class="project-card" data-category="uiux">
+          <img src="img/uiux1.jpg" alt="Landing Page Redesign" />
+          <h3>Landing Page Redesign</h3>
+          <p>Created in Figma, focused on modern layout & colors.</p>
+          <a href="#" target="_blank">View Prototype</a>
+        </div>
+
+        <div class="project-card" data-category="uiux">
+          <img src="img/uiux2.jpg" alt="Mobile App Mockup" />
+          <h3>Mobile App Mockup</h3>
+          <p>Mockup of a shopping app built with Canva.</p>
+          <a href="#" target="_blank">View Design</a>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <img src="img/web1.jpg" alt="Portfolio Website" />
+          <h3>Portfolio Website</h3>
+          <p>Responsive portfolio using HTML, CSS, and JS.</p>
+          <a href="#" target="_blank">Live Demo</a>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <img src="img/web2.jpg" alt="CRUD App" />
+          <h3>CRUD Web App</h3>
+          <p>Basic Create/Read/Update/Delete using DB + HTML.</p>
+          <a href="#" target="_blank">GitHub Repo</a>
+        </div>
+
+      </div>
+    </section>
+
+  <section id="contact" class="animate-on-scroll">
+  <h2>Get In Touch</h2>
+  <div class="contact-container">
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('This is just a template, no message sent!');">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>Contact Info</h3>
+      <p><strong>Email:</strong> prajwalmallathakuri69@gmail.com</p>
+      <p><strong>Phone:</strong> +977 98XXXXXXXX</p>
+      <p><strong>Location:</strong> Kathmandu, Nepal</p>
+    </div>
+  </div>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
